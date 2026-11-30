@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "fullbright1214",
+  "version": "${version}",
+  "name": "FullBright 1214",
+  "description": "Client-side FullBright and red player outlines.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["ru.fullbright1214.FullBright1214"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
